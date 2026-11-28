@@ -93,7 +93,7 @@ I am a **4th-Year Senior Computer Science Student** and a passionate **Junior Da
 ---
 <br />
 
-<h3 align="center">📊 Quick GitHub Overview</h3>
+<h3 align="center">📊</h3>
 
 <div align="center">
   <!-- سنة الانضمام لـ GitHub -->
