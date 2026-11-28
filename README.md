@@ -93,8 +93,6 @@ I am a **4th-Year Senior Computer Science Student** and a passionate **Junior Da
 ---
 <br />
 
-<h3 align="center">📊</h3>
-
 <div align="center">
   <!-- سنة الانضمام لـ GitHub -->
   <img src="https://img.shields.io/badge/GitHub%20Member-Since%202023-181717?style=for-the-badge&logo=github&logoColor=white" alt="Member Since" />
