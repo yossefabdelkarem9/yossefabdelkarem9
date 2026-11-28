@@ -106,7 +106,6 @@ I am a **4th-Year Senior Computer Science Student** and a passionate **Junior Da
   <img src="https://img.shields.io/badge/Focus-Data%20Engineering-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Focus" />
 
   <!-- عداد زوار البروفايل (مضمون وشغال) -->
-  <img src="https://komarev.com/ghpvc/?username=yossefabdelkarem9&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
